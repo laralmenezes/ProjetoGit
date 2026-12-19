@@ -1,1 +1,2 @@
-Tentativa número 1 de uso do Git
+Primeira vez usando o Git.
+Isso é uma alteração
